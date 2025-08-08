@@ -1,0 +1,29 @@
+.container {
+  background-color: violet;
+  padding: 20px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgb(234, 13, 153);
+  border: none;
+  width: 200px;
+  text-align: center;
+  margin: auto;
+  margin-top: 80px;
+}
+
+.inputField {
+  margin: 5px;
+  border-radius: 5px;
+  border: none;
+
+}
+
+.button {
+  padding: 6px 12px;
+  background-color: teal;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  box-shadow:  0 0  10px teal;
+  border: none;
+}

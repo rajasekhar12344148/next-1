@@ -1,0 +1,42 @@
+.calculator {
+  background-color: rgb(15, 188, 215);
+  text-align: center;
+  padding: 25px;
+  margin: 0;
+  font-size: 28px;
+  font-weight: bold;
+  
+}
+
+.navlink1 {
+  background-color:lightblue;
+  padding:20px;
+  text-align: center;
+  line-height: normal;
+
+}
+.navlink:hover{
+    background-color: red;
+    border-radius: 5px;
+    border: none;
+
+}
+
+.navlink {
+  margin: 10px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 20px;
+  color: black;
+  padding: 5px;
+  display: inline-block;
+}
+.footer{
+  background-color: lightblue;
+  text-align: center;
+  font-size: 14px;
+  color: #444;
+  position: fixed;
+  bottom: 0px;
+  width: 100%;
+}
